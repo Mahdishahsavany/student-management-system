@@ -20,3 +20,7 @@ This program allows users to manage student information, including names, codes,
 ## Technologies Used
 
 - Python
+
+## Screenshot
+
+![Student Management System Screenshot](student-management-system.png)
